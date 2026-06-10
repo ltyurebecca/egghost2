@@ -1,0 +1,8 @@
+{
+  "name": "Remix: 疍宅 Egghost",
+  "description": "溫馨、簡約的甜點咖啡店。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

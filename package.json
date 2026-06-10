@@ -1,0 +1,11 @@
+{
+  "name": "egghost-simple",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "npx -y serve@14 --listen 3000",
+    "build": "mkdir -p dist && cp -r index.html style.css main.js images dist/ 2>/dev/null || true"
+  },
+  "dependencies": {}
+}

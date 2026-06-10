@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="zh-TW">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>疍宅 Egghost</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+      @theme {
+        --font-sans: "Noto Sans TC", sans-serif;
+        --font-serif: "Noto Serif TC", serif;
+        --color-brand-bg: #FDFBF8;
+        --color-brand-milk-tea: #E6D2C0;
+        --color-brand-wood: #8B7355;
+        --color-brand-coffee: #4A3728;
+        --color-brand-accent: #E89B50;
+      }
+    </style>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+  </head>
+  <body class="bg-brand-bg text-brand-coffee font-sans scroll-smooth">
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-brand-bg/80 backdrop-blur-sm border-b border-brand-milk-tea/30">
+      <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+        <div class="text-2xl font-serif text-brand-wood font-bold">疍宅 Egghost</div>
+        <div class="space-x-8 font-medium text-brand-coffee hidden md:block">
+          <a href="#關於我們" class="hover:text-brand-accent transition-colors">關於我們</a>
+          <a href="#最新菜單" class="hover:text-brand-accent transition-colors">最新菜單</a>
+          <a href="#聯絡我們" class="hover:text-brand-accent transition-colors">聯絡我們</a>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <!-- Hero -->
+      <section class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0">
+          <img src="images/tieguanyin_guava_plum_chiffon_cake_1779176081757.png" alt="疍宅 Egghost" class="w-full h-full object-cover opacity-40" />
+          <div class="absolute inset-0 bg-brand-bg/60"></div>
+        </div>
+        <div class="text-center z-10 px-4 transition-all duration-1000 transform opacity-100 translate-y-0" id="hero-content">
+          <svg width="80" height="80" viewBox="0 0 24 24" fill="none" class="mx-auto mb-6">
+            <ellipse cx="12" cy="14" rx="7" ry="8" fill="#FDFBF8" stroke="#8B7355" stroke-width="1" />
+            <circle cx="9.5" cy="12" r="0.8" fill="#4A3728" />
+            <circle cx="14.5" cy="12" r="0.8" fill="#4A3728" />
+            <circle cx="8" cy="14" r="1.5" fill="#EF4444" opacity="0.3" />
+            <circle cx="16" cy="14" r="1.5" fill="#EF4444" opacity="0.3" />
+            <path d="M10 16c1 0.5 3 0.5 4 0" stroke="#4A3728" stroke-width="1" stroke-linecap="round" />
+          </svg>
+          <h1 class="text-5xl md:text-7xl font-serif text-brand-coffee mb-6 drop-shadow-sm">
+            一顆蛋，是甜點的靈魂；<br/>
+            一個家，是人心的歸處。
+          </h1>
+          <div class="flex gap-4 justify-center mt-10">
+            <a href="#最新菜單" class="px-8 py-3 bg-brand-accent text-white rounded-full hover:bg-brand-wood transition-colors shadow-md">查看菜單</a>
+            <a href="#聯絡我們" class="px-8 py-3 border-2 border-brand-wood text-brand-wood rounded-full hover:bg-brand-wood hover:text-white transition-colors bg-brand-bg/50 backdrop-blur-sm">立即聯絡</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="關於我們" class="py-24 px-6 max-w-6xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+          <div>
+            <h2 class="text-3xl font-serif text-brand-wood mb-8">關於我們</h2>
+            <p class="text-lg leading-relaxed text-brand-coffee/80 mb-6">
+              「疍＝蛋」，是甜點的靈魂；而我們是宅，希望你走進來，就像回到家。<br/>
+              我們相信，最純粹的滋味，來自最樸實的食材。讓一顆蛋，不只是蛋，而是甜點靈魂的起點。
+            </p>
+            <p class="text-lg leading-relaxed text-brand-coffee/80">
+              讓疍宅，成為你心中那個想回去的地方。<br/>
+              我們希望這裡成為一個有溫度的角落，為喜愛甜食、也熱愛生活的你，留下一點安心的味道、一點值得停留的日常。
+            </p>
+          </div>
+          <div class="rounded-3xl overflow-hidden shadow-lg h-96">
+            <img src="images/blueberry_pudding_chiffon_cake_1779176124630.png" alt="藍莓布丁戚風" class="w-full h-full object-cover" />
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Images -->
+      <section class="py-12 px-6 max-w-7xl mx-auto hidden md:block">
+        <div class="grid grid-cols-3 gap-6">
+          <div class="h-64 rounded-2xl overflow-hidden shadow-md">
+            <img src="images/dan_zhai_fresh_milk_tea_1779176231567.png" alt="疍宅鮮奶茶" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+          </div>
+          <div class="h-64 rounded-2xl overflow-hidden shadow-md">
+            <img src="images/caramel_pork_floss_chiffon_cake_1779176147162_1779781325753.png" alt="焦糖肉鬆戚風" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+          </div>
+          <div class="h-64 rounded-2xl overflow-hidden shadow-md">
+            <img src="images/curry_rice_with_sunnyside_egg_1779176438477.png" alt="太陽蛋牛肋咖哩飯" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+          </div>
+        </div>
+      </section>
+
+      <!-- Menu -->
+      <section id="最新菜單" class="py-24 bg-brand-milk-tea/10">
+        <div class="max-w-7xl mx-auto px-6">
+          <h2 class="text-3xl font-serif text-brand-wood text-center mb-16">最新菜單</h2>
+          
+          <div id="category-selection" class="grid md:grid-cols-3 gap-8">
+            <!-- Categories rendered by JS -->
+          </div>
+
+          <div id="item-selection" class="hidden">
+            <button id="back-to-categories" class="mb-8 text-brand-wood hover:underline">&larr; 返回分類</button>
+            <div id="menu-items-grid" class="grid md:grid-cols-3 gap-8">
+              <!-- Menu Items rendered by JS -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="聯絡我們" class="py-24 max-w-7xl mx-auto px-6">
+        <div class="max-w-2xl mx-auto">
+          <h2 class="text-3xl font-serif text-brand-wood mb-8">聯絡我們</h2>
+          <div class="space-y-4 text-brand-coffee">
+            <p>地址：<a href="https://www.google.com/maps/search/?api=1&query=台北市中正區三元街176號1樓" target="_blank" rel="noopener noreferrer" class="text-brand-wood underline hover:text-brand-coffee">台北市中正區三元街176號1樓</a></p>
+            <p>電話：02-2521-5361</p>
+            <div>
+              <p class="font-bold">營業時間：</p>
+              <p>週一～週四：12:00–21:00</p>
+              <p>週五～週日：12:00–23:00</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-12 text-center border-t border-brand-milk-tea/30">
+      <div class="mb-4 space-x-6">
+        <a href="#" class="text-brand-coffee hover:text-brand-accent">Facebook</a>
+        <a href="#" class="text-brand-coffee hover:text-brand-accent">Instagram</a>
+      </div>
+      <p class="text-sm text-brand-coffee/60">Copyright &copy; Egghost</p>
+    </footer>
+
+    <!-- Modal -->
+    <div id="menu-modal" class="fixed inset-0 z-50 items-center justify-center p-6 bg-black/50 hidden opacity-0 transition-opacity duration-300">
+      <div class="bg-brand-bg p-8 rounded-3xl max-w-lg w-full transform scale-95 transition-transform duration-300" id="modal-content">
+        <div class="h-64 bg-brand-milk-tea/30 rounded-2xl mb-6 flex items-center justify-center text-brand-coffee/50 overflow-hidden">
+          <img id="modal-image" src="" alt="" class="w-full h-full object-cover rounded-2xl" />
+        </div>
+        <h3 id="modal-title" class="text-2xl font-bold text-brand-coffee mb-2"></h3>
+        <p id="modal-price" class="text-xl text-brand-wood font-medium mb-4"></p>
+        <p id="modal-desc" class="text-brand-coffee/80 leading-relaxed mb-6"></p>
+        <button id="close-modal" class="w-full py-3 bg-brand-wood text-white rounded-full hover:bg-brand-coffee transition-colors">
+          關閉
+        </button>
+      </div>
+    </div>
+
+    <!-- Main Logic -->
+    <script src="main.js"></script>
+    <script>
+      lucide.createIcons();
+    </script>
+  </body>
+</html>
+
